@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Dining | Experience the Extraordinary</title>
+    <meta name="description"
+        content="Experience fine dining like never before at Lumina. Modern gastronomy, exquisite atmosphere.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <div class="logo">Lumina.</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#about">Nosotros</a></li>
+            <li><a href="#reservations" class="btn-gold-outline">Reservar</a></li>
+        </ul>
+        <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1 class="fade-in-up">Arte en cada plato</h1>
+            <p class="fade-in-up delay-1">Una experiencia culinaria que despierta los sentidos.</p>
+            <a href="#reservations" class="btn-gold fade-in-up delay-2">Reservar Mesa</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Menu Highlights -->
+    <section id="menu" class="menu-section">
+        <div class="section-header">
+            <h2>Nuestra Selección</h2>
+            <div class="divider-gold"></div>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card glass">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80"
+                    alt="Trufa Carbonara" class="card-image">
+                <div class="card-content">
+                    <h3>Trufa Carbonara</h3>
+                    <p>Pasta fresca hecha a mano, trufa negra de invierno, yema curada.</p>
+                    <span class="price">$32</span>
+                </div>
+            </div>
+            <div class="menu-card glass">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80"
+                    alt="Wagyu A5" class="card-image">
+                <div class="card-content">
+                    <h3>Wagyu A5</h3>
+                    <p>Corte premium japonés, puré de robuchon, reducción de vino tinto.</p>
+                    <span class="price">$120</span>
+                </div>
+            </div>
+            <div class="menu-card glass">
+                <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?auto=format&fit=crop&w=800&q=80"
+                    alt="Océano Azul" class="card-image">
+                <div class="card-content">
+                    <h3>Océano Azul</h3>
+                    <p>Vieiras selladas, espuma de cítricos, caviar oscietra.</p>
+                    <span class="price">$45</span>
+                </div>
+            </div>
+            <div class="menu-card glass">
+                <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80"
+                    alt="Langosta Real" class="card-image">
+                <div class="card-content">
+                    <h3>Langosta Real</h3>
+                    <p>Langosta pochada en mantequilla, risotto de azafrán, coral crujiente.</p>
+                    <span class="price">$85</span>
+                </div>
+            </div>
+            <div class="menu-card glass">
+                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80"
+                    alt="Esfera de Chocolate" class="card-image">
+                <div class="card-content">
+                    <h3>Esfera de Oro</h3>
+                    <p>Chocolate belga oscuro, núcleo de praliné, láminas de oro de 24k.</p>
+                    <span class="price">$28</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section glass-section">
+        <div class="container">
+            <h2 class="fade-in">Nuestra Esencia</h2>
+            <div class="divider-gold"></div>
+            <p class="about-text">
+                En Lumina, la gastronomía trasciende el plato. Fusionamos tradición y vanguardia
+                para crear experiencias multisensoriales. Cada ingrediente cuenta una historia,
+                cada sabor evoca una emotion.
+            </p>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservations" class="reservation-section">
+        <div class="reservation-overlay"></div>
+        <div class="reservation-content glass">
+            <h2>Reserva tu Mesa</h2>
+            <p>Déjanos preparar una velada inolvidable para ti.</p>
+            <form class="reservation-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Nombre" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Teléfono" required>
+                </div>
+                <div class="form-group">
+                    <input type="datetime-local" required>
+                </div>
+                <button type="submit" class="btn-gold">Confirmar Reserva</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget">
+        <!-- Chat Button (Closed State) -->
+        <button id="chat-toggle-btn" class="chat-toggle-btn">
+            <div class="pulse-ring"></div>
+            <i class="fas fa-comment-alt"></i>
+            <span class="notification-dot"></span>
+        </button>
+
+        <!-- Chat Window (Open State) -->
+        <div id="chat-window" class="chat-window glass hidden">
+            <div class="chat-header">
+                <div class="header-info">
+                    <i class="fas fa-robot gold-text"></i>
+                    <div>
+                        <h3>Lumina AI</h3>
+                        <span class="status-indicator online">En línea</span>
+                    </div>
+                </div>
+                <button id="close-chat-btn" class="close-btn"><i class="fas fa-times"></i></button>
+            </div>
+
+            <div id="chat-messages" class="chat-messages">
+                <!-- Messages will appear here -->
+                <div class="message bot-message">
+                    <div class="message-content">
+                        ¡Hola! Soy el asistente virtual de Lumina. ¿En qué puedo ayudarte hoy?
+                    </div>
+                    <span class="timestamp">Ahora</span>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div id="recording-status" class="recording-status hidden">
+                    <span class="wave"></span>
+                    <span class="wave"></span>
+                    <span class="wave"></span>
+                    Escuchando...
+                </div>
+                <div class="input-wrapper">
+                    <button id="voice-btn" class="voice-btn">
+                        <i class="fas fa-microphone"></i>
+                    </button>
+                    <input type="text" id="chat-input" placeholder="Escribe o habla...">
+                    <button id="send-btn" class="send-btn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
